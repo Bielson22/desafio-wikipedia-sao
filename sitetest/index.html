@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sword Art Online Wiki</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f6f6f6;
+    color:#202122;
+}
+
+/* TOPO */
+header{
+    background:#ffffff;
+    border-bottom:1px solid #ccc;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.search input{
+    width:320px;
+    padding:10px;
+    border:1px solid #aaa;
+    border-radius:4px;
+}
+
+/* LAYOUT */
+.container{
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:220px 1fr 220px;
+    gap:20px;
+}
+
+/* MENUS */
+.sidebar{
+    background:#fff;
+    border:1px solid #ccc;
+    padding:15px;
+    height:fit-content;
+}
+
+.sidebar h2{
+    font-size:20px;
+    margin-bottom:12px;
+    border-bottom:1px solid #ddd;
+    padding-bottom:8px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:10px 0;
+}
+
+.sidebar a{
+    text-decoration:none;
+    color:#0645ad;
+}
+
+.sidebar a:hover{
+    text-decoration:underline;
+}
+
+/* CONTEÚDO */
+main{
+    background:#fff;
+    border:1px solid #ccc;
+    padding:30px;
+}
+
+main h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+main h2{
+    margin-top:30px;
+    margin-bottom:10px;
+    border-bottom:1px solid #ccc;
+    padding-bottom:5px;
+}
+
+main p{
+    line-height:1.7;
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+main ul{
+    margin-left:20px;
+    margin-bottom:15px;
+}
+
+main li{
+    margin:8px 0;
+}
+
+/* INFOBOX */
+.infobox{
+    float:right;
+    width:290px;
+    margin:0 0 20px 20px;
+    background:#f8f9fa;
+    border:1px solid #aaa;
+    padding:10px;
+}
+
+.infobox img{
+    width:100%;
+    border-radius:4px;
+}
+
+.infobox h3{
+    text-align:center;
+    margin:10px 0;
+}
+
+/* IMAGENS */
+figure{
+    margin:25px 0;
+    text-align:center;
+}
+
+figure img{
+    width:100%;
+    max-width:750px;
+    border-radius:8px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+figcaption{
+    margin-top:8px;
+    font-size:14px;
+    color:#555;
+}
+
+/* FOOTER */
+footer{
+    margin-top:30px;
+    background:#fff;
+    border-top:1px solid #ccc;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVO */
+@media(max-width:1100px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+.infobox{
+    float:none;
+    width:100%;
+    margin:20px 0;
+}
+
+.search input{
+    width:100%;
+    margin-top:10px;
+}
+
+header{
+    flex-direction:column;
+    gap:10px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Sword Art Online Wiki</div>
+
+<div class="search">
+<input type="text" placeholder="Pesquisar Sword Art Online">
+</div>
+</header>
+
+<div class="container">
+
+<!-- MENU ESQUERDO -->
+<nav class="sidebar">
+<h2>Navegação</h2>
+<ul>
+<li><a href="#historia">História</a></li>
+<li><a href="#personagens">Personagens</a></li>
+<li><a href="#arcos">Arcos</a></li>
+<li><a href="#curiosidades">Curiosidades</a></li>
+</ul>
+</nav>
+
+<!-- CONTEÚDO -->
+<main>
+
+<h1>Sword Art Online</h1>
+
+<div class="infobox">
+<img src="img/sword2.jpg" alt="Personagens principais">
+
+<h3>Informações</h3>
+<p><b>Autor:</b> Reki Kawahara</p>
+<p><b>Gênero:</b> Ação, Romance, Fantasia</p>
+<p><b>Origem:</b> Japão</p>
+<p><b>Estreia:</b> 2012</p>
+<p><b>Estúdio:</b> A-1 Pictures</p>
+</div>
+
+<p>
+<b>Sword Art Online</b>, também conhecido como <b>SAO</b>, é uma famosa franquia japonesa baseada na light novel escrita por Reki Kawahara. 
+A série mistura ação intensa, romance e tecnologia futurista.
+</p>
+
+<p>
+No ano de 2022, milhares de jogadores entram no primeiro MMORPG de realidade virtual totalmente imersivo chamado Sword Art Online.
+</p>
+
+<p>
+Porém, todos descobrem que ficaram presos dentro do jogo. A única forma de escapar é derrotar os 100 andares do castelo Aincrad. Se alguém morrer no jogo, também morre na vida real.
+</p>
+
+<!-- IMAGEM 1 -->
+<figure>
+<img src="img/sword2.jpeg" alt="Kirito e Asuna">
+<figcaption>
+Kirito e Asuna observando a lua em Aincrad durante sua jornada.
+</figcaption>
+</figure>
+
+<section id="historia">
+<h2>História</h2>
+
+<p>
+O protagonista é <b>Kirito</b>, um jogador solo extremamente habilidoso. Ao longo da aventura ele conhece <b>Asuna</b>, uma guerreira veloz e inteligente que se torna sua principal parceira.
+</p>
+
+<p>
+Juntos, enfrentam monstros, chefes e desafios emocionais enquanto tentam libertar todos os jogadores presos no sistema.
+</p>
+
+</section>
+
+<section id="personagens">
+<h2>Personagens Principais</h2>
+
+<ul>
+<li><b>Kirito</b> – O Espadachim Negro.</li>
+<li><b>Asuna</b> – Guerreira veloz e líder nata.</li>
+<li><b>Sinon</b> – Especialista em armas de fogo.</li>
+<li><b>Leafa</b> – Irmã de Kirito e guerreira fada.</li>
+<li><b>Alice</b> – Heroína do arco Alicization.</li>
+</ul>
+
+<!-- IMAGEM 2 -->
+<figure>
+<img src="img/sword.jpg" alt="Personagens reunidos">
+<figcaption>
+Os principais personagens da série reunidos em arte promocional.
+</figcaption>
+</figure>
+
+</section>
+
+<section id="arcos">
+<h2>Arcos da História</h2>
+
+<p><b>Aincrad:</b> luta pela sobrevivência no castelo.</p>
+<p><b>Fairy Dance:</b> aventura em Alfheim Online.</p>
+<p><b>Phantom Bullet:</b> Gun Gale Online.</p>
+<p><b>Alicization:</b> o maior arco da franquia.</p>
+<p><b>War of Underworld:</b> batalha final no submundo.</p>
+
+<!-- IMAGEM 3 -->
+<figure>
+<img src="img/sword3.jpeg" alt="Leafa voando">
+<figcaption>
+Leafa em Alfheim Online mostrando sua velocidade e poder aéreo.
+</figcaption>
+</figure>
+
+</section>
+
+<section id="curiosidades">
+<h2>Curiosidades</h2>
+
+<p>
+• SAO ajudou a popularizar animes de realidade virtual.<br>
+• Kirito e Asuna formam um dos casais mais famosos dos animes.<br>
+• A franquia possui filmes, jogos e spin-offs.<br>
+• Alicization é considerado um dos melhores arcos da série.
+</p>
+
+</section>
+
+</main>
+
+<!-- MENU DIREITO -->
+<aside class="sidebar">
+<h2>Neste Artigo</h2>
+<ul>
+<li><a href="#historia">História</a></li>
+<li><a href="#personagens">Personagens</a></li>
+<li><a href="#arcos">Arcos</a></li>
+<li><a href="#curiosidades">Curiosidades</a></li>
+</ul>
+</aside>
+
+</div>
+
+<footer>
+<p>Última edição em 2026</p>
+<p>Conteúdo inspirado no estilo Wikipédia.</p>
+</footer>
+
+</body>
+</html>
